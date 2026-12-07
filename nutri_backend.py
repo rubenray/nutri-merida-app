@@ -89,7 +89,7 @@ def generar_menu_gemini(api_key, datos_usuario, metricas, frutas, preferencias):
         f"6. Usa texto limpio en formato Markdown sin emojis complejos para facilitar la exportación a PDF y LaTeX."
     )
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash",
         contents=prompt,
     )
     return response.text
